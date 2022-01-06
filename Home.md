@@ -2,6 +2,8 @@ Convolutional neural network using Tensorflow to recognize German traffic signs.
 
 ![](https://github.com/brucebl/GermanTrafficSigns/blob/main/ExampleImages.png)
 
+![](https://github.com/brucebl/GermanTrafficSigns/blob/main/DatasetClassCoverage.png)
+
  Layer (type)                Output Shape              Param #   
 =================================================================
  input_1 (InputLayer)        [(None, 64, 64, 3)]       0         
@@ -43,3 +45,6 @@ Total params: 4,279,979
 Trainable params: 4,279,339
 Non-trainable params: 640hhjkhbglglzdf
 
+![](https://github.com/brucebl/GermanTrafficSigns/blob/main/TrainingGraph.png)
+![](https://github.com/brucebl/GermanTrafficSigns/blob/main/LossGraph.png)
+https://github.com/brucebl/GermanTrafficSigns/blob/main/Predicted.png
