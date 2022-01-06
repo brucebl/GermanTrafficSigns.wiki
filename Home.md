@@ -1,5 +1,7 @@
 Convolutional neural network using Tensorflow to recognize German traffic signs.
 
+![](https://github.com/brucebl/GermanTrafficSigns/blob/main/ExampleImages.png)
+
  Layer (type)                Output Shape              Param #   
 =================================================================
  input_1 (InputLayer)        [(None, 64, 64, 3)]       0         
