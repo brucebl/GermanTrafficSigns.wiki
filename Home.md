@@ -47,4 +47,4 @@ Non-trainable params: 640hhjkhbglglzdf
 
 ![](https://github.com/brucebl/GermanTrafficSigns/blob/main/TrainingGraph.png)
 ![](https://github.com/brucebl/GermanTrafficSigns/blob/main/LossGraph.png)
-https://github.com/brucebl/GermanTrafficSigns/blob/main/Predicted.png
+![](https://github.com/brucebl/GermanTrafficSigns/blob/main/Predicted.png)
