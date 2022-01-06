@@ -36,7 +36,7 @@ Convolutional neural network using Tensorflow to recognize German traffic signs.
  hNormalization)                                                 
                                                                  
  dense_1 (Dense)             (None, 43)                5547      
-                                                                        =================================================================
+=================================================================
 Total params: 4,279,979
 Trainable params: 4,279,339
 Non-trainable params: 640hhjkhbglglzdf
